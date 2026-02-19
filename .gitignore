@@ -1,0 +1,73 @@
+“Jarvis, build me a website.”
+
+And it actually does.
+
+This week, I built my own voice-controlled AI coding assistant — inspired by Iron Man’s Jarvis.
+
+Now I can literally say:
+
+“Jarvis, create a portfolio website using HTML, CSS and JavaScript”
+
+And it:
+
+Understands the request
+
+Decides which tools to use
+
+Creates files inside a secure workspace
+
+Writes real code
+
+And replies back in a neural voice
+
+All in real time.
+
+🧠 How It Works (Tech Stack)
+
+Under the hood:
+
+🔹 Google Gemini (gemini-3-flash-preview) – reasoning engine
+🔹 LangGraph – agent workflow & tool routing
+🔹 LangChain – LLM integration layer
+🔹 SpeechRecognition + PyAudio – voice input
+🔹 edge-tts + pygame – neural voice output
+🔹 Custom sandboxed file system tools – safe file creation & editing
+🔹 Python + AsyncIO + Threading – stable real-time execution
+
+Architecture flow:
+
+Wake Word → Speech to Text → LangGraph Agent → Gemini → Tool Execution → Neural Voice Response
+
+⚙ What Makes It Interesting
+
+This is not just text generation.
+
+It’s a:
+
+Tool-calling AI agent
+
+Voice-controlled system
+
+File-aware coding assistant
+
+Structured multi-node workflow
+
+Basically a mini Cursor… controlled by voice.
+
+Still improving it with:
+
+Multi-step planning
+
+Memory
+
+Smarter project structure
+
+But this version already feels futuristic.
+
+Iron Man vibes? Maybe 😄
+
+#AI #Python #LLM #LangGraph #GenerativeAI #BuildInPublic #VoiceAI #Gemini #Developers
+.venv/
+venv/
+env/
+workspace/
